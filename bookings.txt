@@ -1,0 +1,2 @@
+Alice booked Single Room
+Bob booked Double Room
